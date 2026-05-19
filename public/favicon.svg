@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="neonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00f5d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9b5de5;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle with glassmorphism effect -->
+  <circle cx="50" cy="50" r="45" fill="rgba(5,7,20,0.8)" stroke="url(#neonGlow)" stroke-width="2" filter="url(#glow)"/>
+
+  <!-- Rock gesture (fist) -->
+  <g transform="translate(50,50)">
+    <!-- Palm -->
+    <ellipse cx="0" cy="5" rx="8" ry="12" fill="url(#neonGlow)" filter="url(#glow)"/>
+
+    <!-- Thumb -->
+    <ellipse cx="-6" cy="-2" rx="3" ry="5" fill="url(#neonGlow)" filter="url(#glow)" transform="rotate(-30)"/>
+
+    <!-- Fingers (closed fist) -->
+    <rect x="-2" y="-15" width="4" height="12" rx="2" fill="url(#neonGlow)" filter="url(#glow)"/>
+    <rect x="2" y="-15" width="4" height="12" rx="2" fill="url(#neonGlow)" filter="url(#glow)"/>
+    <rect x="6" y="-15" width="4" height="12" rx="2" fill="url(#neonGlow)" filter="url(#glow)"/>
+    <rect x="-6" y="-15" width="4" height="12" rx="2" fill="url(#neonGlow)" filter="url(#glow)"/>
+  </g>
+
+  <!-- Subtle inner glow -->
+  <circle cx="50" cy="50" r="35" fill="none" stroke="rgba(0,245,212,0.2)" stroke-width="1"/>
+</svg>
